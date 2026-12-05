@@ -1,0 +1,10 @@
+services:
+  hybsens:
+    build: .
+    ports:
+      - "7860:7860"
+    environment:
+      TORCH_NUM_THREADS: "4"
+      MAX_IMAGE_SIDE: "512"
+    restart: unless-stopped
+    init: true
